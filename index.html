@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Timezone Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Timezone Finder</h1>
+
+    <div class="card">
+      <h2>Your Current Timezone</h2>
+      <p id="current-timezone">Fetching...</p>
+    </div>
+
+    <div class="card">
+      <h2>Find Timezone by Address</h2>
+      <input type="text" id="address" placeholder="Enter address" />
+      <button onclick="getTimezoneByAddress()">Get Timezone</button>
+      <p id="address-timezone"></p>
+    </div>
+
+    <p class="error" id="error"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
